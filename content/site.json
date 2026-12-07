@@ -573,7 +573,30 @@
         "fr": "Rencontres, fêtes culturelles, assemblées : retrouvons-nous.",
         "en": "Gatherings, cultural celebrations, general meetings: let’s get together."
       },
-      "items": [],
+      "items": [
+        {
+          "date": "2027-01-02",
+          "time": "16h30 · 4:30 PM",
+          "title": {
+            "fr": "Soirée sénégalaise",
+            "en": "Senegalese Night"
+          },
+          "place": {
+            "fr": "10765 135A St, Surrey, BC",
+            "en": "10765 135A St, Surrey, BC"
+          },
+          "details": {
+            "fr": "Rencontre des cultures sénégalaise et canadienne : cuisine sénégalaise, prestations culturelles et soirée dansante.",
+            "en": "A celebration of Senegalese and Canadian cultures: Senegalese cuisine, cultural performances and dancing."
+          },
+          "image": "/assets/uploads/soiree-senegalaise-2027.webp",
+          "link": "",
+          "linkLabel": {
+            "fr": "",
+            "en": ""
+          }
+        }
+      ],
       "emptyTitle": {
         "fr": "Aucun événement annoncé pour le moment",
         "en": "No event announced yet"
@@ -602,21 +625,25 @@
         "en": "Join SDBS"
       },
       "text": {
-        "fr": "Votre participation fait notre force. L’adhésion est ouverte à toute personne qui partage nos buts.",
-        "en": "Your participation is our strength. Membership is open to everyone who shares our goals."
+        "fr": "Obtenez votre carte de membre en 2 étapes. Votre carte vous est envoyée par courriel dès que le paiement est validé. Elle est valable jusqu’au 3 octobre 2027.",
+        "en": "Get your membership card in 2 steps. Your card is emailed to you as soon as the payment is confirmed. It is valid until October 3, 2027."
       },
       "bullets": [
         {
-          "fr": "Avoir 18 ans ou plus et accepter les buts et le code de conduite de l’association",
-          "en": "Be 18 or older and accept the society’s purposes and code of conduct"
+          "fr": "1. Remplissez le formulaire d’adhésion (2 minutes)",
+          "en": "1. Fill in the membership form (2 minutes)"
         },
         {
-          "fr": "Régler la cotisation annuelle",
-          "en": "Pay the annual membership fee"
+          "fr": "2. Envoyez votre cotisation par Interac à transfer@sunugalbc.ca, avec votre prénom et votre nom dans le message. Membre classique : 25 $ par an",
+          "en": "2. Send your fee by Interac e-Transfer to transfer@sunugalbc.ca, with your first and last name in the message. Regular member: $25 per year"
         },
         {
-          "fr": "Les plus jeunes participent aux activités avec l’autorisation de leurs parents",
-          "en": "Younger people take part in activities with their parents’ permission"
+          "fr": "Sans les 2 étapes (formulaire et paiement), nous ne pourrons pas vous envoyer votre carte",
+          "en": "Without both steps (form and payment), we cannot send you your card"
+        },
+        {
+          "fr": "Avoir 18 ans ou plus. Les plus jeunes participent aux activités avec l’autorisation de leurs parents",
+          "en": "Be 18 or older. Younger people take part in activities with their parents’ permission"
         }
       ],
       "button": {
@@ -630,18 +657,18 @@
             "en": "Become a member"
           },
           "text": {
-            "fr": "Votez à l’assemblée générale, participez aux décisions et soutenez l’association par votre cotisation.",
-            "en": "Vote at the general meeting, take part in decisions and support the society through your membership fee."
+            "fr": "Votez pour élire le bureau et sur les décisions importantes de l’association, et profitez des avantages membres en préparation.",
+            "en": "Vote to elect the board and on the society’s important decisions, and enjoy the member benefits we are preparing."
           },
           "link": {
-            "fr": "Demander l’adhésion",
-            "en": "Apply to join"
+            "fr": "Remplir le formulaire",
+            "en": "Fill in the form"
           },
           "message": {
             "fr": "",
             "en": ""
           },
-          "url": "https://docs.google.com/forms/d/e/1FAIpQLSf4Z-xMk07yKNevCwX0RI9YdZGLQMStnDF8NMlWZgoX7J2z2Q/viewform"
+          "url": "https://forms.gle/4kXihC8q4jQe7hMR9"
         },
         {
           "title": {
@@ -682,10 +709,10 @@
           "url": "https://docs.google.com/forms/d/e/1FAIpQLSf4Z-xMk07yKNevCwX0RI9YdZGLQMStnDF8NMlWZgoX7J2z2Q/viewform"
         }
       ],
-      "membershipUrl": "https://docs.google.com/forms/d/e/1FAIpQLSf4Z-xMk07yKNevCwX0RI9YdZGLQMStnDF8NMlWZgoX7J2z2Q/viewform",
+      "membershipUrl": "https://forms.gle/4kXihC8q4jQe7hMR9",
       "membershipLabel": {
-        "fr": "Devenir Membre",
-        "en": "Become a member"
+        "fr": "Remplir le formulaire",
+        "en": "Fill in the form"
       },
       "donationUrl": "https://docs.google.com/forms/d/e/1FAIpQLSf4Z-xMk07yKNevCwX0RI9YdZGLQMStnDF8NMlWZgoX7J2z2Q/viewform",
       "donationLabel": {
