@@ -415,3 +415,13 @@ nav.main a{white-space:nowrap}
 @media (max-width:1080px) and (min-width:601px){
   .hero-visual.is-seal .logo{max-width:300px}
 }
+
+/* réseaux sociaux */
+.socs{display:flex;flex-wrap:wrap;gap:10px;margin-top:6px}
+.cline .socs a.soc{display:inline-flex;align-items:center;gap:8px;padding:8px 14px;border:1.5px solid var(--line);border-radius:999px;font-size:15px}
+.cline .socs a.soc:hover{border-color:var(--vert-sdbs);text-decoration:none}
+a.soc svg,a.fsoc svg{width:18px;height:18px;flex:none}
+.fsocs{display:flex;gap:10px}
+a.fsoc{display:inline-flex;align-items:center;justify-content:center;width:40px;height:40px;border-radius:50%;background:#ffffff14;color:#fff}
+a.fsoc:hover{background:var(--or,#F5C400);color:var(--vert-sdbs)}
+a.fsoc span{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}

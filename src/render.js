@@ -54,6 +54,15 @@ function img(src, alt, cls, extra = '') {
   const s = safeUrl(src);
   return s ? `<img class="${cls}" src="${s}" alt="${esc(alt)}" loading="lazy"${extra}>` : '';
 }
+
+const IG_ICON = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>';
+const FB_ICON = '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M14 8h3V4h-3a4 4 0 0 0-4 4v2H7v4h3v8h4v-8h3l1-4h-4V8z"/></svg>';
+function socials(st, cls) {
+  const out = [];
+  if (safeUrl(st.instagram)) out.push(`<a class="${cls}" href="${safeUrl(st.instagram)}" target="_blank" rel="noopener" aria-label="Instagram">${IG_ICON}<span>Instagram</span></a>`);
+  if (safeUrl(st.facebook)) out.push(`<a class="${cls}" href="${safeUrl(st.facebook)}" target="_blank" rel="noopener" aria-label="Facebook">${FB_ICON}<span>Facebook</span></a>`);
+  return out.join('');
+}
 function waHref(settings, msg) {
   return `https://wa.me/${esc(settings.whatsapp || '')}?text=${encodeURIComponent(fr(msg) || 'Bonjour SDBS, ')}`;
 }
@@ -278,6 +287,8 @@ R.contact = (s, c) => {
           <div><small>${L({ fr: 'Courriel', en: 'Email' })}</small><a href="mailto:${esc(st.email)}">${esc(st.email)}</a></div></div>` : ''}
         ${st.address ? `<div class="cline"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg></span>
           <div><small>${L({ fr: 'Siège enregistré', en: 'Registered office' })}</small><strong>${esc(st.address)}</strong></div></div>` : ''}
+        ${socials(st, 'soc') ? `<div class="cline"><span class="ico">${IG_ICON}</span>
+          <div><small>${L({ fr: 'Suivez-nous', en: 'Follow us' })}</small><div class="socs">${socials(st, 'soc')}</div></div></div>` : ''}
         <div class="cbtns">
           ${st.email ? `<a class="btn btn-primary" href="mailto:${esc(st.email)}">${L({ fr: 'Écrire un courriel', en: 'Send an email' })}</a>` : ''}
           ${st.whatsapp ? `<a class="btn ${st.email ? 'btn-ghost' : 'btn-primary'} js-wa" href="${waHref(st, '')}" target="_blank" rel="noopener">WhatsApp</a>` : ''}
@@ -382,6 +393,7 @@ ${shown.map(id => R[id](c.sections[id], c)).join('\n')}
       <div class="motto">UNITED<span class="d">·</span>SUPPORTIVE<span class="d">·</span>COMMITTED</div>
       ${has(c.footer && c.footer.legal) ? `<small>${L(c.footer.legal)}</small>` : ''}
     </div>
+    ${socials(st, 'fsoc') ? `<div class="fsocs">${socials(st, 'fsoc')}</div>` : ''}
     <nav class="fnav" aria-label="Footer">
       ${navItems.join('')}
     </nav>

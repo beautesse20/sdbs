@@ -197,6 +197,8 @@ const SCHEMA = [
     help: 'Les informations utilisées partout sur le site.',
     fields: [
       { k: 'siteUrl', t: 'text', label: 'Adresse du site', hint: 'Exemple : https://sdbs.netlify.app (utilisée par Google et pour les partages).', type: 'url' },
+      { k: 'instagram', t: 'text', label: 'Lien Instagram (facultatif)', hint: 'Exemple : https://www.instagram.com/senegalesebc_diaspora', type: 'url' },
+      { k: 'facebook', t: 'text', label: 'Lien Facebook (facultatif)', hint: 'Collez le lien de la page Facebook.', type: 'url' },
       { k: 'contactName', t: 'text', label: 'Personne à contacter (facultatif)', hint: 'Exemple : Emile Nioke, président. Le nom va ici, pas dans le téléphone.' },
       { k: 'phone', t: 'text', label: 'Téléphone affiché', hint: 'Uniquement un numéro. Exemple : (672) 558-3698. Laissez vide pour ne pas afficher de téléphone.' },
       { k: 'whatsapp', t: 'text', label: 'Numéro WhatsApp', hint: 'Indicatif du pays puis numéro, chiffres uniquement. Exemple : 16725583698', digits: true },
