@@ -597,6 +597,34 @@
             "fr": "",
             "en": ""
           }
+        },
+        {
+          "date": "2026-12-12",
+          "weekly": true,
+          "time": "17h45 – 19h30 · 5:45–7:30 PM",
+          "title": {
+            "fr": "Foot en salle",
+            "en": "Indoor soccer"
+          },
+          "place": {
+            "fr": "Gymnase · 65 E Sixth Ave, New Westminster",
+            "en": "Gym · 65 E Sixth Ave, New Westminster"
+          },
+          "details": {
+            "fr": "Seul(e) ou entre amis, les équipes se font sur place. 7 $ · 16 ans et +. Seulement 16 places : réserve et paie en ligne avant de venir. Pas de crampons.",
+            "en": "Alone or with friends, teams are made on the spot. $7 · 16+. Only 16 spots: book and pay online before you come. No cleats."
+          },
+          "image": "/assets/uploads/foot-samedi.webp",
+          "link": "https://cityofnewwestminster.perfectmind.com/23693/Clients/BookMe4LandingPages/Class?widgetId=2edd14d7-7dee-4a06-85e1-e211553c48d5&redirectedFromEmbededMode=False&classId=90860f70-3240-4e34-9707-987f6774b349",
+          "linkLabel": {
+            "fr": "Réserver ma place",
+            "en": "Book my spot"
+          },
+          "link2": "https://chat.whatsapp.com/KCqdz9GHhl0Gsux01VgzUo",
+          "link2Label": {
+            "fr": "Groupe WhatsApp",
+            "en": "WhatsApp group"
+          }
         }
       ],
       "emptyTitle": {

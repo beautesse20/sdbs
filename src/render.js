@@ -214,20 +214,26 @@ R.events = (s, c) => `
   <div class="wrap">
     ${head(s)}
     <div class="events" id="events-list">
-      ${(s.items || []).filter(e => e.date).sort((a, b) => a.date < b.date ? -1 : 1).map(e => {
+      ${(s.items || []).filter(e => e.date).sort((a, b) => (!!a.weekly - !!b.weekly) || (a.date < b.date ? -1 : 1)).map(e => {
         const d = new Date(e.date + 'T12:00:00');
         const mf = d.toLocaleDateString('fr-CA', { month: 'short' }).replace('.', '');
         const me = d.toLocaleDateString('en-CA', { month: 'short' }).replace('.', '');
         const ff = d.toLocaleDateString('fr-CA', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' });
         const fe = d.toLocaleDateString('en-CA', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' });
-        return `<article class="event${e.image ? ' has-img' : ''}" data-date="${esc(e.date)}">
+        const wf = d.toLocaleDateString('fr-CA', { weekday: 'long' }), we = d.toLocaleDateString('en-CA', { weekday: 'long' });
+        const when = e.weekly ? L({ fr: 'Tous les ' + wf + 's', en: 'Every ' + we }) : L({ fr: ff, en: fe });
+        const badge = e.weekly
+          ? `<div class="edate"><small>${L({ fr: 'Chaque', en: 'Every' })}</small><b class="wd">${L({ fr: wf.slice(0, 3), en: we.slice(0, 3) })}</b></div>`
+          : `<div class="edate"><b>${d.getDate()}</b><small>${L({ fr: mf, en: me })}</small></div>`;
+        return `<article class="event${e.image ? ' has-img' : ''}${e.weekly ? ' weekly' : ''}"${e.weekly ? '' : ` data-date="${esc(e.date)}"`}>
         ${img(e.image, fr(e.title), 'event-img')}
-        <div class="edate"><b>${d.getDate()}</b><small>${L({ fr: mf, en: me })}</small></div>
+        ${badge}
         <div>
           <h3>${L(e.title)}</h3>
-          <div class="meta">${L({ fr: ff, en: fe })}${e.time ? ' · ' + esc(e.time) : ''}${has(e.place) ? '<br>' + L(e.place) : ''}</div>
+          <div class="meta">${when}${e.time ? ' · ' + esc(e.time) : ''}${has(e.place) ? '<br>' + L(e.place) : ''}</div>
           ${has(e.details) ? `<p>${L(e.details, true)}</p>` : ''}
           ${smartLink(e.link, 'elink', `${L(has(e.linkLabel) ? e.linkLabel : { fr: 'Billets et inscription', en: 'Tickets and registration' })} →`, e.title)}
+          ${smartLink(e.link2, 'elink', `${L(has(e.link2Label) ? e.link2Label : { fr: 'En savoir plus', en: 'Learn more' })} →`, e.title)}
         </div>
       </article>`;
       }).join('\n      ')}

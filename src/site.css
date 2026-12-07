@@ -425,3 +425,9 @@ a.soc svg,a.fsoc svg{width:18px;height:18px;flex:none}
 a.fsoc{display:inline-flex;align-items:center;justify-content:center;width:40px;height:40px;border-radius:50%;background:#ffffff14;color:#fff}
 a.fsoc:hover{background:var(--or,#F5C400);color:var(--vert-sdbs)}
 a.fsoc span{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+
+/* événement hebdomadaire */
+.event.weekly .edate b.wd{font-size:22px;text-transform:uppercase;letter-spacing:.04em}
+.event{align-content:start}
+.event .elink{display:flex;width:fit-content;gap:4px}
+.event .elink + .elink{margin-top:0}
