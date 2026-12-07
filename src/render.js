@@ -195,6 +195,23 @@ R.activities = (s) => `
   </div>
 </section>`;
 
+R.president = (s) => {
+  const v = safeUrl(s.video);
+  if (!v) return '';
+  const poster = safeUrl(s.poster);
+  return `
+<section id="president">
+  <div class="wrap pres">
+    <div class="pres-video"><video controls playsinline preload="none"${poster ? ` poster="${poster}"` : ''} src="${v}"></video></div>
+    <div class="pres-text">
+      ${head(s)}
+      ${has(s.text) ? `<p class="pres-p">${L(s.text, true)}</p>` : ''}
+      ${has(s.name) ? `<div class="pres-name"><b>${L(s.name)}</b>${has(s.role) ? `<span>${L(s.role)}</span>` : ''}</div>` : ''}
+    </div>
+  </div>
+</section>`;
+};
+
 R.gallery = (s) => {
   const photos = (s.photos || []).filter(p => p.image);
   if (!photos.length) return '';
@@ -309,13 +326,14 @@ R.contact = (s, c) => {
 </section>`;
 };
 
-const ANCHORS = { about: 'a-propos', mission: 'mission', board: 'bureau', activities: 'activites', gallery: 'photos', events: 'evenements', involved: 'adhesion', contact: 'contact' };
-export const SECTION_IDS = ['hero', 'about', 'mission', 'board', 'activities', 'gallery', 'events', 'involved', 'contact'];
+const ANCHORS = { president: 'president', about: 'a-propos', mission: 'mission', board: 'bureau', activities: 'activites', gallery: 'photos', events: 'evenements', involved: 'adhesion', contact: 'contact' };
+export const SECTION_IDS = ['hero', 'about', 'president', 'mission', 'board', 'activities', 'gallery', 'events', 'involved', 'contact'];
 
 function isShown(id, c) {
   const s = c.sections[id];
   if (!s || s.visible === false) return false;
   if (id === 'gallery' && !(s.photos || []).some(p => p.image)) return false;
+  if (id === 'president' && !s.video) return false;
   return true;
 }
 

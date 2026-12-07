@@ -127,6 +127,20 @@ const SCHEMA = [
     ]
   },
   {
+    id: 'president', label: 'Rencontre avec le président', icon: 'camera', section: true,
+    help: 'La vidéo de présentation du président. La section n’apparaît sur le site que si un lien de vidéo est renseigné.',
+    fields: [
+      { k: 'nav', t: 'bi', label: 'Nom dans le menu', hint: 'Un ou deux mots seulement (exemple : « Président »).' },
+      { k: 'overline', t: 'bi', label: 'Petit texte au-dessus du titre' },
+      { k: 'title', t: 'bi', label: 'Titre' },
+      { k: 'text', t: 'bil', label: 'Texte' },
+      { k: 'name', t: 'bi', label: 'Nom' },
+      { k: 'role', t: 'bi', label: 'Fonction' },
+      { k: 'video', t: 'text', label: 'Lien de la vidéo (.mp4)', hint: 'Exemple : /assets/video/rencontre-president.mp4. Laissez vide pour cacher la section.' },
+      { k: 'poster', t: 'image', label: 'Image affichée avant la lecture', hint: IMG_HINT }
+    ]
+  },
+  {
     id: 'gallery', label: 'Photos', icon: 'camera', section: true,
     help: 'Une galerie de photos de la communauté. La section n’apparaît sur le site que s’il y a au moins une photo. Demandez toujours l’accord des personnes photographiées (et des parents pour les enfants).',
     fields: [
@@ -280,7 +294,7 @@ function fatal(msg) {
 // S'assure que toutes les sections et listes existent (si le fichier est ancien ou incomplet)
 function normalize(c) {
   c.settings ||= {}; c.footer ||= { legal: bi() }; c.sections ||= {};
-  c.order ||= ['hero', 'about', 'mission', 'board', 'activities', 'gallery', 'events', 'involved', 'contact'];
+  c.order ||= ['hero', 'about', 'president', 'mission', 'board', 'activities', 'gallery', 'events', 'involved', 'contact'];
   for (const p of PANELS.filter(p => p.section)) {
     c.sections[p.id] ||= { visible: true };
     if (!c.order.includes(p.id)) c.order.push(p.id);

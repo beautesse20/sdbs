@@ -431,3 +431,15 @@ a.fsoc span{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0
 .event{align-content:start}
 .event .elink{display:flex;width:fit-content;gap:4px}
 .event .elink + .elink{margin-top:0}
+
+/* rencontre avec le président */
+#president{background:var(--soft)}
+.pres{display:grid;grid-template-columns:minmax(0,360px) 1fr;gap:48px;align-items:center}
+.pres-video video{display:block;width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:var(--r-md);background:#0B3D2E;box-shadow:0 14px 34px #0b3d2e33}
+.pres-p{font-size:17px;color:var(--muted);margin-top:4px;max-width:560px}
+.pres-name{margin-top:22px;padding-left:16px;border-left:4px solid var(--or)}
+.pres-name b{display:block;font-size:20px;color:var(--vert-sdbs)}
+.pres-name span{font-size:14px;color:var(--muted)}
+@media (max-width:800px){.pres{grid-template-columns:1fr;gap:24px}.pres-video{max-width:340px;margin:0 auto;width:100%}.pres-text{order:-1}}
+/* menu plus compact quand il y a beaucoup de rubriques */
+@media (min-width:1081px) and (max-width:1440px){nav.main{gap:0}nav.main a{padding:10px 7px;font-size:14px}}

@@ -21,6 +21,7 @@
   "order": [
     "hero",
     "about",
+    "president",
     "mission",
     "board",
     "activities",
@@ -555,7 +556,43 @@
         "fr": "",
         "en": ""
       },
-      "photos": []
+      "photos": [
+        {
+          "image": "/assets/uploads/jersey-trio.webp",
+          "caption": {
+            "fr": "Remise des maillots SDBS",
+            "en": "SDBS jerseys handed out"
+          }
+        },
+        {
+          "image": "/assets/uploads/jersey-equipe.webp",
+          "caption": {
+            "fr": "L’équipe de foot avec ses nouveaux maillots",
+            "en": "The soccer team with its new jerseys"
+          }
+        },
+        {
+          "image": "/assets/uploads/foot-match-1.webp",
+          "caption": {
+            "fr": "Foot en salle du samedi",
+            "en": "Saturday indoor soccer"
+          }
+        },
+        {
+          "image": "/assets/uploads/foot-match-2.webp",
+          "caption": {
+            "fr": "Foot en salle du samedi",
+            "en": "Saturday indoor soccer"
+          }
+        },
+        {
+          "image": "/assets/uploads/drapeau-groupe.webp",
+          "caption": {
+            "fr": "Réunis autour du drapeau du Sénégal",
+            "en": "Together around the flag of Senegal"
+          }
+        }
+      ]
     },
     "events": {
       "visible": true,
@@ -769,6 +806,35 @@
         "en": "A question, an idea for an activity, or need some help? Reach out."
       },
       "showMap": false
+    },
+    "president": {
+      "visible": true,
+      "nav": {
+        "fr": "Président",
+        "en": "President"
+      },
+      "overline": {
+        "fr": "Rencontre",
+        "en": "Meet"
+      },
+      "title": {
+        "fr": "Rencontrez notre président",
+        "en": "Meet our president"
+      },
+      "text": {
+        "fr": "Emile Nioke, président de la SDBS, se présente et vous parle de l’association et de ses objectifs.",
+        "en": "Emile Nioke, president of SDBS, introduces himself and talks about the society and its goals."
+      },
+      "name": {
+        "fr": "Emile Nioke",
+        "en": "Emile Nioke"
+      },
+      "role": {
+        "fr": "Président de la SDBS",
+        "en": "President of SDBS"
+      },
+      "video": "/assets/video/rencontre-president.mp4",
+      "poster": "/assets/uploads/rencontre-president-poster.webp"
     }
   },
   "footer": {
